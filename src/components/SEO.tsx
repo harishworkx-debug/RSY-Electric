@@ -36,7 +36,7 @@ export default function SEO({ title, description, canonical, schema }: SEOProps)
       <script type="application/ld+json">
         {JSON.stringify({
           '@context': 'https://schema.org',
-          '@type': 'LocalBusiness',
+          '@type': ['LocalBusiness', 'Electrician'],
           name: BUSINESS.name,
           telephone: BUSINESS.phone,
           areaServed: BUSINESS.serviceArea,

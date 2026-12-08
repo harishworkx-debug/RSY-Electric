@@ -205,7 +205,7 @@ export default function LocationPage({ location, variant }: LocationPageProps) {
               <p className="text-neutral-600 mb-4">
                 For detailed service information, see our main location service pages in {mainLocation.name}.
               </p>
-              <Link to={`/electrical-services-${mainLocation.slug}`} className="btn-outline">
+              <Link to={`/electrician-${mainLocation.slug}`} className="btn-outline">
                 View {mainLocation.name} Services <ArrowRight className="h-4 w-4" />
               </Link>
             </div>

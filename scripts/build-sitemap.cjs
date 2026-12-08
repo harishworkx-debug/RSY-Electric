@@ -25,10 +25,9 @@ for (const s of serviceSlugs) {
   urls.push({ loc: `${baseUrl}/${s}`, priority: '0.9', changefreq: 'monthly' });
 }
 
-// 22 Location pages (11 cities × 2 variants)
+// 11 Location pages (consolidated to primary electrician-{location} URLs)
 for (const l of locSlugs) {
   urls.push({ loc: `${baseUrl}/electrician-${l}`, priority: '0.8', changefreq: 'monthly' });
-  urls.push({ loc: `${baseUrl}/electrical-services-${l}`, priority: '0.7', changefreq: 'monthly' });
 }
 
 // 5 Blog posts

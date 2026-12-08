@@ -65,9 +65,6 @@ export default function ServiceAreasPage() {
                   <MapPin className="h-4 w-4" />
                   Electrician {mainLocation.name}
                 </Link>
-                <Link to={`/electrical-services-${mainLocation.slug}`} className="btn-outline text-sm">
-                  Electrical Services {mainLocation.name}
-                </Link>
               </div>
             </div>
             <div className="card p-6">
@@ -123,12 +120,6 @@ export default function ServiceAreasPage() {
                     className="inline-flex items-center gap-1 text-sm font-semibold text-primary-600 hover:text-primary-700"
                   >
                     Electrician {loc.name} <ArrowRight className="h-3 w-3" />
-                  </Link>
-                  <Link
-                    to={`/electrical-services-${loc.slug}`}
-                    className="inline-flex items-center gap-1 text-sm font-semibold text-primary-600 hover:text-primary-700"
-                  >
-                    Electrical Services {loc.name} <ArrowRight className="h-3 w-3" />
                   </Link>
                 </div>
               </div>

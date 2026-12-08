@@ -24,7 +24,7 @@ export default function HomePage() {
   return (
     <>
       <SEO
-        title="RSY Electric | Residential Electrician in Miami Gardens, FL"
+        title="Electrician in Miami Gardens, FL | RSY Electric"
         description="Need electrical repairs, panel service, lighting, or home wiring in Miami Gardens, FL? Contact RSY Electric. Call 786-733-0075 for service."
         canonical="/"
         schema={faqSchema}
@@ -47,7 +47,7 @@ export default function HomePage() {
               Serving {BUSINESS.mainLocationFull}
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6 animate-slide-up">
-              Residential Electrician in Miami Gardens, FL
+              Trusted Residential Electrician in Miami Gardens, FL
             </h1>
             <p className="text-lg md:text-xl text-neutral-300 mb-8 leading-relaxed">
               Expert residential electrical services for safe, reliable home electrical work. From outlet repair to panel upgrades, our licensed electricians are here to help.

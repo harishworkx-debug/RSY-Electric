@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -55,7 +55,7 @@ function App() {
                 <Route
                   key={`svc-${loc.slug}`}
                   path={`/electrical-services-${loc.slug}`}
-                  element={<LocationPage location={loc} variant="electrical-services" />}
+                  element={<Navigate to={`/electrician-${loc.slug}`} replace />}
                 />
               ))}
               <Route path="*" element={<NotFoundPage />} />
